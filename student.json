@@ -1,0 +1,100 @@
+{
+  "students": [
+    {
+      "student_id": "UG001",
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "program": "Undergraduate",
+      "courses": [
+        "CS101",
+        "CS201"
+      ],
+      "grades": {
+        "CS101": {
+          "course_code": "CS101",
+          "letter_grade": "A",
+          "grade_points": 4.0,
+          "date": "2026-02-13"
+        },
+        "CS201": {
+          "course_code": "CS201",
+          "letter_grade": "B+",
+          "grade_points": 3.3,
+          "date": "2026-02-13"
+        }
+      },
+      "major": "Computer Science",
+      "year": 2,
+      "type": "undergraduate"
+    },
+    {
+      "student_id": "UG002",
+      "name": "Bob Smith",
+      "email": "bob@example.com",
+      "program": "Undergraduate",
+      "courses": [
+        "CS101"
+      ],
+      "grades": {
+        "CS101": {
+          "course_code": "CS101",
+          "letter_grade": "B",
+          "grade_points": 3.0,
+          "date": "2026-02-13"
+        }
+      },
+      "major": "Information Technology",
+      "year": 1,
+      "type": "undergraduate"
+    },
+    {
+      "student_id": "GR001",
+      "name": "Charlie Brown",
+      "email": "charlie@example.com",
+      "program": "Graduate",
+      "courses": [
+        "CS301",
+        "CS401"
+      ],
+      "grades": {
+        "CS301": {
+          "course_code": "CS301",
+          "letter_grade": "A-",
+          "grade_points": 3.7,
+          "date": "2026-02-13"
+        },
+        "CS401": {
+          "course_code": "CS401",
+          "letter_grade": "A",
+          "grade_points": 4.0,
+          "date": "2026-02-13"
+        }
+      },
+      "research_area": "Machine Learning",
+      "advisor": "Dr. Anderson",
+      "type": "graduate"
+    }
+  ],
+  "courses": [
+    {
+      "course_code": "CS101",
+      "name": "Introduction to Programming",
+      "credits": 3
+    },
+    {
+      "course_code": "CS201",
+      "name": "Data Structures",
+      "credits": 4
+    },
+    {
+      "course_code": "CS301",
+      "name": "Algorithms",
+      "credits": 4
+    },
+    {
+      "course_code": "CS401",
+      "name": "Machine Learning",
+      "credits": 3
+    }
+  ]
+}
